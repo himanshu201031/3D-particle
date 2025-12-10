@@ -1,0 +1,7 @@
+{
+  "name": "ZenParticles 3D",
+  "description": "A real-time, gesture-controlled 3D particle playground using Three.js and Computer Vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
